@@ -1,0 +1,29 @@
+# Environment files
+.env
+*.env
+
+# Python cache and build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Ignore backend secrets or configs
+Learn-ease-main/backend/app.py
+
+# Node & frontend dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# System / IDE files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python virtual environments
+venv/
+env/
